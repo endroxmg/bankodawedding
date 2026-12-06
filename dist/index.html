@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#351422">
+  <meta name="description" content="Celebrate the wedding of Mohit Singh and Pooja Rajawat, 24–26 January 2027. Explore the ceremonies, moments and invitation.">
+  <meta property="og:title" content="Mohit & Pooja · Wedding Invitation">
+  <meta property="og:description" content="With love and blessings, we invite you to celebrate with us · 24–26 January 2027">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/photo-3.webp">
+  <title>Mohit & Pooja · Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="cover" class="cover" role="dialog" aria-modal="true" aria-label="Open wedding invitation">
+    <div class="cover-grain"></div>
+    <div class="cover-frame"></div>
+    <div class="cover-content">
+      <span class="eyebrow light">SHREE GANESHAYA NAMAH</span>
+      <div class="cover-seal" aria-hidden="true">M <span>✦</span> P</div>
+      <p class="cover-kicker">Together with our families, we invite you to celebrate</p>
+      <h1>Mohit <em>&</em> Pooja</h1>
+      <p class="cover-date">24 — 26 January 2027</p>
+      <p class="cover-guest" id="coverGuest">A special invitation for you</p>
+      <button id="openButton" class="button gold-button">Enter the celebration</button>
+    </div>
+    <div class="cover-bottom">BANKODA · KUTKA · RAJASTHAN</div>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Back to beginning"><span class="brand-mark">M<span>&</span>P</span><small>THE WEDDING</small></a>
+    <nav aria-label="Main navigation"><a href="#couple">The couple</a><a href="#celebrations">Celebrations</a><a href="#moments">Moments</a></nav>
+    <button id="musicButton" class="icon-button music-button" type="button" aria-label="Play music" aria-pressed="false"><span class="music-icon">♫</span><span id="musicLabel">Sound off</span></button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-photo" role="img" aria-label="Mohit and Pooja together"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-inner">
+        <p class="eyebrow light reveal">WITH THE BLESSINGS OF OUR FAMILIES</p>
+        <p class="hero-script reveal">a celebration of love</p>
+        <h2 id="heroTitle" class="reveal">Mohit <i>&</i> Pooja</h2>
+        <div class="ornament reveal" aria-hidden="true"><span>✦</span></div>
+        <p class="hero-date reveal">24—26 JANUARY 2027 <span>·</span> RAJASTHAN</p>
+        <p class="hero-personal reveal" id="heroGuest"></p>
+        <a class="scroll-cue" href="#couple">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section id="couple" class="section couple-section">
+      <div class="section-heading reveal"><span class="eyebrow">TWO SOULS · ONE JOURNEY</span><h2>The Couple</h2><p>A celebration made more beautiful by the people who share it with us.</p></div>
+      <div class="couple-layout">
+        <div class="couple-image-wrap reveal"><img src="assets/photo-5.webp" alt="Mohit and Pooja in wedding attire" loading="lazy"><span class="image-corner"></span></div>
+        <div class="couple-copy reveal"><span class="eyebrow">AN INVITATION FROM OUR FAMILIES</span><h3>Mohit Singh <span class="amp">&</span> Pooja Rajawat</h3><p>As we begin this new chapter together, we would be honoured to have your presence and blessings at our wedding celebrations.</p><div class="line-flower" aria-hidden="true">✦</div><p class="signature">With love, Mohit & Pooja</p></div>
+      </div>
+    </section>
+
+    <section id="celebrations" class="section events-section">
+      <div class="section-heading reveal"><span class="eyebrow">THREE DAYS · MANY MEMORIES</span><h2>The Celebrations</h2><p>Join us for every cherished moment along the way.</p></div>
+      <div class="event-days">
+        <article class="event-day reveal"><div class="day-photo"><img src="assets/photo-2.webp" alt="The couple holding hands" loading="lazy"></div><div class="day-details"><span class="day-number">01 / SUNDAY</span><h3>24 <span>January</span></h3><div class="event-row"><span class="event-icon">✧</span><div><h4>Chhota Ganesh</h4><p>8:00 AM onwards</p></div></div><div class="event-row"><span class="event-icon">✧</span><div><h4>Bada Ganesh</h4><p>7:00 PM onwards</p></div></div></div></article>
+        <article class="event-day reverse reveal"><div class="day-photo"><img src="assets/photo-4.webp" alt="Mohit and Pooja exchanging a ring" loading="lazy"></div><div class="day-details"><span class="day-number">02 / MONDAY</span><h3>25 <span>January</span></h3><div class="event-row"><span class="event-icon">✧</span><div><h4>Mandap Grah Shanti</h4><p>1:00 PM</p></div></div><div class="event-row"><span class="event-icon">✧</span><div><h4>Preeti Bhoj</h4><p>3:00 PM onwards</p></div></div><div class="event-row"><span class="event-icon">✧</span><div><h4>Mahila Sangeet</h4><p>7:00 PM onwards</p></div></div></div></article>
+        <article class="event-day reveal"><div class="day-photo"><img src="assets/photo-3.webp" alt="Mohit and Pooja celebrating together" loading="lazy"></div><div class="day-details"><span class="day-number">03 / TUESDAY</span><h3>26 <span>January</span></h3><div class="event-row"><span class="event-icon">✧</span><div><h4>Baraat</h4><p>4:00 AM · Bankoda to Kutka</p></div></div><div class="event-row"><span class="event-icon">✧</span><div><h4>Hast Milap</h4><p>7:00 PM · Kutka, Sawai Madhopur</p></div></div></div></article>
+      </div>
+    </section>
+
+    <section id="moments" class="section gallery-section"><div class="section-heading reveal"><span class="eyebrow">A FEW PRECIOUS MOMENTS</span><h2>Before the Wedding</h2><p>Little glimpses of a beautiful beginning.</p></div><div class="gallery-grid"><button class="gallery-item tall reveal" data-photo="3" aria-label="Open photo 1"><img src="assets/photo-3.webp" alt="Mohit and Pooja together" loading="lazy"></button><button class="gallery-item reveal" data-photo="1" aria-label="Open photo 2"><img src="assets/photo-1.webp" alt="Mohit and Pooja outdoors" loading="lazy"></button><button class="gallery-item reveal" data-photo="4" aria-label="Open photo 3"><img src="assets/photo-4.webp" alt="The couple at their celebration" loading="lazy"></button><button class="gallery-item reveal" data-photo="2" aria-label="Open photo 4"><img src="assets/photo-2.webp" alt="The couple holding hands" loading="lazy"></button><button class="gallery-item reveal" data-photo="5" aria-label="Open photo 5"><img src="assets/photo-5.webp" alt="Portrait of Mohit and Pooja" loading="lazy"></button></div></section>
+
+    <section class="closing-section"><div class="closing-inner reveal"><span class="eyebrow">WITH LOVE & BLESSINGS</span><div class="closing-flower" aria-hidden="true">✦</div><h2>Your presence is our<br><em>greatest blessing.</em></h2><p>We look forward to celebrating with you.</p><div class="closing-names">Mohit <span>&</span> Pooja</div><p class="closing-date">24 — 26 JANUARY 2027 · RAJASTHAN</p><div class="closing-actions"><button id="shareButton" class="button dark-button" type="button">Copy invitation link</button></div><p class="closing-note" id="shareStatus" role="status"></p></div></section>
+  </main>
+
+  <footer><span>MOHIT & POOJA</span><small>MADE WITH LOVE · 2027</small><a href="#top">Back to top ↑</a></footer>
+
+  <dialog id="galleryDialog" class="media-dialog"><button class="dialog-close" aria-label="Close photo" type="button">×</button><img alt="Wedding photograph"><div class="dialog-nav"><button id="previousPhoto" aria-label="Previous photo">‹</button><span id="photoCounter"></span><button id="nextPhoto" aria-label="Next photo">›</button></div></dialog>
+  <audio id="backgroundMusic" src="assets/music.mp3" loop preload="none"></audio>
+</body>
+</html>

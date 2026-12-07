@@ -1,0 +1,27 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "Mohit and Pooja wedding invitation · 24–26 January 2027",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild dist/analytics.js --bundle --outfile=dist/analytics.bundle.js --format=iife --minify",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/endroxmg/bankodawedding.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/endroxmg/bankodawedding/issues"
+  },
+  "homepage": "https://github.com/endroxmg/bankodawedding#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
